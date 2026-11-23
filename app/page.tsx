@@ -2,9 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowIcon, SparkIcon } from "./_components/ArrowIcon";
 import { FeaturedOffers } from "./_components/FeaturedOffers";
+import { HomeTreatmentMenu } from "./_components/HomeTreatmentMenu";
 import { HoursList, OpenStatus } from "./_components/OpenStatus";
 import {
-  CarePrinciples,
   FirstVisitPreview,
   SignatureCare,
 } from "./_components/SignatureCare";
@@ -73,14 +73,14 @@ export default function Home() {
             to <em>yourself.</em>
           </h1>
           <p className="lw-hero-intro">
-            Lymphatic massage, facial care and considered recovery support in
-            our women-only Altona clinic.
+            Lymphatic massage, facial care and quiet recovery.
+            A women-only clinic in Altona.
           </p>
           <div className="lw-actions">
             <Link className="lw-button" href="#treatment-finder">
               Find your treatment <span aria-hidden="true"><ArrowIcon direction="down" /></span>
             </Link>
-            <Link className="lw-text-link" href="/services#service-prices">
+            <Link className="lw-text-link" href="#treatment-menu">
               Browse treatments & prices <ArrowIcon />
             </Link>
           </div>
@@ -149,7 +149,7 @@ export default function Home() {
 
       <SignatureCare />
       <TreatmentFinder />
-      <CarePrinciples />
+      <HomeTreatmentMenu />
       <FeaturedOffers />
 
       <section className="lw-section lw-rituals" id="equipment">
@@ -163,8 +163,8 @@ export default function Home() {
             </h2>
           </div>
           <p>
-            Discover the wellness spaces inside our clinic. Book a single
-            session, or find a pack that fits your routine.
+            A little warmth, movement or stillness. Explore a studio session
+            at your own pace.
           </p>
         </div>
         <div className="lw-ritual-grid">
@@ -210,7 +210,7 @@ export default function Home() {
 
       <FirstVisitPreview />
 
-      <section className="lw-membership-story lw-photo-story">
+      <section className="lw-membership-story lw-photo-story" data-suppress-sticky="true">
         <div className="lw-story-image">
           <Image
             src="/images/clinic/recovery-boots-session.webp"
@@ -227,8 +227,8 @@ export default function Home() {
             into <em>your month.</em>
           </h2>
           <p>
-            Make time for yourself with monthly machine sessions, from Beachside
-            Essential to VIP Reset.
+            Make your favourite studio sessions part of your month.
+            Explore four memberships, at your pace.
           </p>
           <p className="lw-membership-price">
             From {formatPrice(membershipFrom)} <span>/ month</span>

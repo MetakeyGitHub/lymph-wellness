@@ -20,9 +20,8 @@ export function SignatureCare() {
           </h2>
         </div>
         <p>
-          Lymphatic massage is at the heart of Lymph & Wellness. Explore
-          hands-on body care, time for your face, or a conversation about care
-          after surgery.
+          Personal care for your body, your face and your recovery.
+          Find a comfortable place to begin.
         </p>
       </div>
       <div className="lw-care-paths">
@@ -35,8 +34,8 @@ export function SignatureCare() {
             <p className="lw-overline">Lymphatic body care</p>
             <h3>Time, in good hands.</h3>
             <p>
-              Compare our 60- and 90-minute lymphatic massage appointments, or
-              explore the separately named massage and EMS combination.
+              Choose 60 or 90 minutes of lymphatic massage, or explore
+              massage with abdominal EMS.
             </p>
             <p className="lw-care-price">
               From {formatPrice(findOffer("LWC001").price)}{" "}
@@ -59,8 +58,7 @@ export function SignatureCare() {
             <p className="lw-overline">Facial care</p>
             <h3>A moment for your face.</h3>
             <p>
-              Facial massage, cupping, LED combinations and Signature Qi
-              therapies. Find the experience you have in mind.
+              Facial massage, cupping, LED combinations and Signature Qi care.
             </p>
             <Link
               className="lw-text-link"
@@ -168,8 +166,8 @@ export function FirstVisitPreview() {
           <em>Even the first time.</em>
         </h2>
         <p>
-          Know where to go, what to ask and what comes next. Walk through your
-          first visit before you arrive.
+          Where to go, what to bring and what to expect. Feel at home before
+          you arrive.
         </p>
         <ol>
           {[

@@ -37,15 +37,14 @@ export function FeaturedOffers() {
         <div>
           <p className="lw-overline">Thoughtfully brought together</p>
           <h2>
-            A little time.
+            Your next visit.
             <br />
-            <em>A lovely ritual.</em>
+            <em>A little more you.</em>
           </h2>
         </div>
         <div className="lw-featured-intro">
           <p>
-            One visit to look forward to, or a reason to return. Explore a few
-            ways to make time for yourself.
+            Choose a combined appointment or a session pack to enjoy over time.
           </p>
           <Link className="lw-text-link" href="/packages">
             All experiences & session packs <ArrowIcon />
@@ -53,13 +52,12 @@ export function FeaturedOffers() {
         </div>
       </div>
       <div className="lw-featured-grid">
-        {featured.map((entry, index) => {
+        {featured.map((entry) => {
           const offer = findOffer(entry.code);
           const pack = offer.kind === "series_package";
           return (
             <article className="lw-feature-card" key={offer.code}>
               <header>
-                <span aria-hidden="true">0{index + 1}</span>
                 <p className="lw-overline">
                   {pack ? "Buy now · book later" : "Book one visit"}
                 </p>

@@ -65,6 +65,8 @@ Styles live in two files. `app/site.css` holds structural rules for the inner pa
 
 The visual language is drawn from the clinic itself: arches frame photography (`--arch`), a serif display voice carries headings with italic emphasis via `<em>`, and one clay accent (`--clay`) stands in for the cove lighting. Clay passes AA on ivory only; on darker surfaces `--accent` switches to sand. Keep clay to display text and decoration.
 
+The homepage treatment menu uses native disclosures and the shared catalogue for every price, duration and exact booking destination. Keep the complete searchable catalogue on `/services`. The official monogram appears as static, low-opacity CSS backgrounds in the finder panel, membership story and footer introduction; keep it decorative and preserve the original SVG artwork. The mobile hero uses compact spacing to show the clinic photograph within the opening screen. Promotional banners should only be added for verified, current offers with an expiry.
+
 Motion is CSS only. Entrance animations use scroll-driven timelines where supported and are removed under `prefers-reduced-motion`. `OpenStatus` and `HoursList` read the regular hours in `app/_data/site.ts` in Melbourne time; they do not know about public holidays or one-off closures, so keep that data current.
 
 Client reviews and star ratings are intentionally absent. Testimonials are restricted when advertising regulated health services in Australia (the catalogue includes acupuncture); take advice before adding any.
